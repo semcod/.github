@@ -1,7 +1,7 @@
 # Semcod
 
 [![Organization](https://img.shields.io/badge/GitHub-semcod-black.svg)](https://github.com/semcod)
-[![Projects](https://img.shields.io/badge/projects-97-blue.svg)](https://github.com/semcod?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-99-blue.svg)](https://github.com/semcod?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, automatyzacja LLM, orchestracja i delivery.
@@ -71,6 +71,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [fixos-native](https://github.com/semcod/fixos-native) · [www](https://semcod.github.io/fixos-native/) | Fixos Native | Python |
 | [fixpi](https://github.com/semcod/fixpi) · [www](https://semcod.github.io/fixpi/) | Local Raspberry Pi network recovery powered by fixos | Python |
 | [fixplesk](https://github.com/semcod/fixplesk) · [www](https://semcod.github.io/fixplesk/) | Tenant-scoped Plesk and WordPress diagnostics, declarative playbooks, and guarded remediation | Python |
+| [flas](https://github.com/semcod/flas) · [www](https://semcod.github.io/flas/) | One flasher for IoT boards: ESP32/ESP8266, RP2040/RP2350, STM32, AVR, SAMD, nRF52, Teensy, SWD, UF2, MicroPython WebREPL, ArduinoOTA | Python |
 | [flowguard](https://github.com/semcod/flowguard) · [www](https://semcod.github.io/flowguard/) | Autonomous bounded concurrent dispatch and flow governor for Heyasa | Python |
 | [gitive](https://github.com/semcod/gitive) · [www](https://semcod.github.io/gitive/) | Gitive CLI, benchmark controller and private workspace tools | Python |
 | [giton](https://github.com/semcod/giton) · [www](https://semcod.github.io/giton/) | Local AI layer for git: orchestrates policies & plugins between commit and push. | HTML |
@@ -128,6 +129,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [testwins](https://github.com/semcod/testwins) · [www](https://semcod.github.io/testwins/) | Evidence-first testing for web, shell and desktop with TestQL, CDP, LiteLLM and computer vision | Python |
 | [todocs](https://github.com/semcod/todocs) · [www](https://semcod.github.io/todocs/) | Static-analysis documentation generator for project portfolios — WordPress-ready markdown articles without LLM | Python |
 | [uncrash](https://github.com/semcod/uncrash) · [www](https://semcod.github.io/uncrash/) | Fast local recovery snapshots with optional encryption | Python |
+| [usbc](https://github.com/semcod/usbc) · [www](https://semcod.github.io/usbc/) | See and use USB / USB-C peripherals: devices, Type-C ports, Power Delivery, alternate modes, USB4, and the Python library for each | Python |
 | [vallm](https://github.com/semcod/vallm) · [www](https://semcod.github.io/vallm/) | A complete toolkit for validating LLM-generated code | HTML |
 | [weekly](https://github.com/semcod/weekly) · [www](https://semcod.github.io/weekly/) | Weekly | Python |
 | [willset](https://github.com/semcod/willset) · [www](https://semcod.github.io/willset/) | Typed SQLite settings with authenticated CLI, SQL and URI transports | Python |
@@ -145,7 +147,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 
 ## Statystyki
 
-- **Łącznie projektów**: 96
+- **Łącznie projektów**: 98
 - **Strony projektów**: `https://semcod.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-11_

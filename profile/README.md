@@ -1,7 +1,7 @@
 # Semcod
 
 [![Organization](https://img.shields.io/badge/GitHub-semcod-black.svg)](https://github.com/semcod)
-[![Projects](https://img.shields.io/badge/projects-99-blue.svg)](https://github.com/semcod?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-101-blue.svg)](https://github.com/semcod?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, automatyzacja LLM, orchestracja i delivery.
@@ -57,6 +57,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [code2graph](https://github.com/semcod/code2graph) · [www](https://semcod.github.io/code2graph/) | Semantic code graph and topology models for static analysis | Python |
 | [code2llm-rust](https://github.com/semcod/code2llm-rust) · [www](https://semcod.github.io/code2llm-rust/) | High-performance native Rust acceleration extension for code2llm | Rust |
 | [code2toon](https://github.com/semcod/code2toon) · [www](https://semcod.github.io/code2toon/) | TOON (Topology Oriented Object Notation) parser, validator, and schema engine | Python |
+| [content](https://github.com/semcod/content) · [www](https://semcod.github.io/content/) | Content service: allowlisted lockerless commands published over HTTP and JSON | — |
 | [costs](https://github.com/semcod/costs) · [www](https://semcod.github.io/costs/) | Zero-config AI cost calculator per commit/model with liteLLM | Python |
 | [coterminal](https://github.com/semcod/coterminal) · [www](https://semcod.github.io/coterminal/) | Event-sourced terminal agent watcher and auto-responder (CQRS + ES) | Python |
 | [deconnnected](https://github.com/semcod/deconnnected) · [www](https://semcod.github.io/deconnnected/) | Cross-layer dependency correlation and safe refactoring planner for applications. | Python |
@@ -114,6 +115,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [regres](https://github.com/semcod/regres) · [www](https://semcod.github.io/regres/) | Regression/import diagnostics helpers with TOON reports | Python |
 | [reko](https://github.com/semcod/reko) · [www](https://semcod.github.io/reko/) | Refaktoryzacja hardkodowanych wartości, struktur i kodu w projektach Python | HTML |
 | [repatch](https://github.com/semcod/repatch) · [www](https://semcod.github.io/repatch/) | Scope-based HTML/CSS/DOM patch utilities and LLM patch helpers | Python |
+| [retire](https://github.com/semcod/retire) · [www](https://semcod.github.io/retire/) | Retirement advisor: which local service can be closed, decided by a human on evidence | — |
 | [search](https://github.com/semcod/search) · [www](https://semcod.github.io/search/) | Local evidence-backed project search with SQLite FTS5, DSL and Polish/English NL | Python |
 | [semcod](https://github.com/semcod/semcod) · [www](https://semcod.github.io/semcod/) | A Python package for musical string manipulation and analysis | Python |
 | [skillm](https://github.com/semcod/skillm) · [www](https://semcod.github.io/skillm/) | Skillm | Python |
@@ -147,7 +149,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 
 ## Statystyki
 
-- **Łącznie projektów**: 98
+- **Łącznie projektów**: 100
 - **Strony projektów**: `https://semcod.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-11_
+_Ostatnia aktualizacja: 2026-12-12_

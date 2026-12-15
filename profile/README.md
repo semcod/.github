@@ -1,7 +1,7 @@
 # Semcod
 
 [![Organization](https://img.shields.io/badge/GitHub-semcod-black.svg)](https://github.com/semcod)
-[![Projects](https://img.shields.io/badge/projects-101-blue.svg)](https://github.com/semcod?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-102-blue.svg)](https://github.com/semcod?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, automatyzacja LLM, orchestracja i delivery.
@@ -74,6 +74,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [fixplesk](https://github.com/semcod/fixplesk) · [www](https://semcod.github.io/fixplesk/) | Tenant-scoped Plesk and WordPress diagnostics, declarative playbooks, and guarded remediation | Python |
 | [flas](https://github.com/semcod/flas) · [www](https://semcod.github.io/flas/) | One flasher for IoT boards: ESP32/ESP8266, RP2040/RP2350, STM32, AVR, SAMD, nRF52, Teensy, SWD probes, UF2, MicroPython WebREPL and… | Python |
 | [flowguard](https://github.com/semcod/flowguard) · [www](https://semcod.github.io/flowguard/) | Autonomous bounded concurrent dispatch and flow governor for Heyasa | Python |
+| [gitev](https://github.com/semcod/gitev) · [www](https://semcod.github.io/gitev/) | Gitev | Python |
 | [gitive](https://github.com/semcod/gitive) · [www](https://semcod.github.io/gitive/) | Gitive CLI, benchmark controller and private workspace tools | Python |
 | [giton](https://github.com/semcod/giton) · [www](https://semcod.github.io/giton/) | Local AI layer for git: orchestrates policies & plugins between commit and push. | HTML |
 | [glon](https://github.com/semcod/glon) · [www](https://semcod.github.io/glon/) | Python package for garbage collection utilities and memory management | Python |
@@ -149,7 +150,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 
 ## Statystyki
 
-- **Łącznie projektów**: 100
+- **Łącznie projektów**: 101
 - **Strony projektów**: `https://semcod.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-14_
+_Ostatnia aktualizacja: 2026-12-15_

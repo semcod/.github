@@ -48,7 +48,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 |---------|------|-------|
 | [algitex](https://github.com/semcod/algitex) · [www](https://semcod.github.io/algitex/) | Progressive algorithmization toolchain — from LLM to deterministic code, from proxy to tickets | Python |
 | [algocode](https://github.com/semcod/algocode) · [www](https://semcod.github.io/algocode/) | Algorithmic Code & Backlog Analysis Engine with NL-DSL-LLM Architecture and MCP Server | Python |
-| [apifit](https://github.com/semcod/apifit) · [www](https://semcod.github.io/apifit/) | Offline contract matching and JSON message translation for OpenAPI, MCP and WellManifest | Python |
+| [apifit](https://github.com/semcod/apifit) · [www](https://semcod.github.io/apifit/) | Match API operations and adapt JSON messages across OpenAPI, MCP and WellManifest | Python |
 | [archpat](https://github.com/semcod/archpat) · [www](https://semcod.github.io/archpat/) | Pattern-aware architecture graph synthesis from user stories | Python |
 | [ats-benchmark](https://github.com/semcod/ats-benchmark) · [www](https://semcod.github.io/ats-benchmark/) | Ats Benchmark | Python |
 | [bottlenecks](https://github.com/semcod/bottlenecks) · [www](https://semcod.github.io/bottlenecks/) | Find bottlenecks everywhere: Python code (static), runtime (cProfile), pipelines/DAGs and host system resources | Python |

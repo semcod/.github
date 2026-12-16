@@ -1,7 +1,7 @@
 # Semcod
 
 [![Organization](https://img.shields.io/badge/GitHub-semcod-black.svg)](https://github.com/semcod)
-[![Projects](https://img.shields.io/badge/projects-102-blue.svg)](https://github.com/semcod?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-103-blue.svg)](https://github.com/semcod?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, automatyzacja LLM, orchestracja i delivery.
@@ -48,6 +48,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 |---------|------|-------|
 | [algitex](https://github.com/semcod/algitex) · [www](https://semcod.github.io/algitex/) | Progressive algorithmization toolchain — from LLM to deterministic code, from proxy to tickets | Python |
 | [algocode](https://github.com/semcod/algocode) · [www](https://semcod.github.io/algocode/) | Algorithmic Code & Backlog Analysis Engine with NL-DSL-LLM Architecture and MCP Server | Python |
+| [apifit](https://github.com/semcod/apifit) · [www](https://semcod.github.io/apifit/) | Offline contract matching and JSON message translation for OpenAPI, MCP and WellManifest | Python |
 | [archpat](https://github.com/semcod/archpat) · [www](https://semcod.github.io/archpat/) | Pattern-aware architecture graph synthesis from user stories | Python |
 | [ats-benchmark](https://github.com/semcod/ats-benchmark) · [www](https://semcod.github.io/ats-benchmark/) | Ats Benchmark | Python |
 | [bottlenecks](https://github.com/semcod/bottlenecks) · [www](https://semcod.github.io/bottlenecks/) | Find bottlenecks everywhere: Python code (static), runtime (cProfile), pipelines/DAGs and host system resources | Python |
@@ -150,7 +151,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 
 ## Statystyki
 
-- **Łącznie projektów**: 101
+- **Łącznie projektów**: 102
 - **Strony projektów**: `https://semcod.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-16_

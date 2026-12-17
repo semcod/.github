@@ -3,10 +3,30 @@
   "coordinator": "semcod/.github",
   "scheduled_repositories": [
     "autogrammar/code2schema",
+    "autogrammar/codot",
+    "autogrammar/cql",
     "autogrammar/curllm",
+    "autogrammar/dbos",
+    "autogrammar/doql",
+    "autogrammar/env2llm",
+    "autogrammar/gillm",
+    "autogrammar/hillm",
     "autogrammar/imgl",
+    "autogrammar/intract",
+    "autogrammar/iterun",
+    "autogrammar/nexu",
     "autogrammar/nlp2cmd",
+    "autogrammar/nlp2dsl",
+    "autogrammar/nlp2env",
+    "autogrammar/nlp2uri",
     "autogrammar/op3",
-    "autogrammar/toonic"
+    "autogrammar/oql",
+    "autogrammar/redsl",
+    "autogrammar/sumd",
+    "autogrammar/testql",
+    "autogrammar/tillm",
+    "autogrammar/toonic",
+    "autogrammar/vql",
+    "autogrammar/weboql"
   ]
 }

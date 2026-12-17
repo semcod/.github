@@ -19,9 +19,16 @@ class RoutingTests(unittest.TestCase):
         self.assertEqual(self.select('repository_dispatch', {'action': 'org-repo-changed', 'client_payload': {'repository': 'autogrammar/imgl'}}), (['autogrammar/imgl'], False))
 
     def test_enrollment_preserves_full_identity(self):
-        for target in ('autogrammar/nlp2cmd', 'autogrammar/curllm'):
+        targets = self.managed_autogrammar_targets()
+        self.assertEqual(len(targets), 26)
+        for target in targets:
             with self.subTest(target=target):
                 self.assert_metadata_only_target(target)
+
+    @staticmethod
+    def managed_autogrammar_targets():
+        catalog = json.loads((Path(__file__).resolve().parents[1] / 'managed-repositories.json').read_text())
+        return [r for r in catalog['scheduled_repositories'] if r.startswith('autogrammar/')]
 
     def assert_metadata_only_target(self, target):
         org, name = target.split('/')

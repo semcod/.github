@@ -3,14 +3,14 @@
   "schema": "wellmanifest.docs/document/v1",
   "id": "org-metadata-sync",
   "kind": "information",
-  "version": 4,
+  "version": 5,
   "title": "Synchronizacja metadanych przez wspólny koordynator",
   "status": "implemented",
   "owner": "semcod/.github",
   "created": "2026-09-06",
   "updated": "2026-12-17",
   "review_after": "2026-12-24",
-  "source_revision": "c12602ad14d9001c583d43fd015f63854078ca13",
+  "source_revision": "e8294393c258a85d77c9644255c679808caf33a9",
   "affected_repositories": [
     "semcod/.github"
   ],
@@ -33,7 +33,7 @@ Koordynator rozpoznaje pełną tożsamość repozytorium i synchronizuje wyłąc
 <!-- docs:section scope -->
 ## Zakres
 
-Właścicielem mechanizmu jest semcod/.github. Lista zarządzanych zewnętrznych repozytoriów znajduje się w [org-sync/managed-repositories.json](../../org-sync/managed-repositories.json). Obejmuje autogrammar/code2schema, autogrammar/curllm, autogrammar/imgl, autogrammar/nlp2cmd, autogrammar/op3 i autogrammar/toonic. Lista jest zamknięta; nie oznacza całej organizacji. Inne instalacje koordynatora zachowują zakres własnej organizacji.
+Właścicielem mechanizmu jest semcod/.github. Lista zarządzanych zewnętrznych repozytoriów znajduje się w [org-sync/managed-repositories.json](../../org-sync/managed-repositories.json). Obejmuje 26 repozytoriów Autogrammar wymienionych w tym katalogu, w tym autogrammar/code2schema, autogrammar/curllm, autogrammar/imgl, autogrammar/nlp2cmd, autogrammar/op3 i autogrammar/toonic. Lista jest zamknięta; nie oznacza całej organizacji. Inne instalacje koordynatora zachowują zakres własnej organizacji.
 
 <!-- docs:section evidence -->
 ## Dowody
@@ -43,7 +43,7 @@ Wersja źródłowa jest przypięta w metadanych. [Nieudana synchronizacja imgl](
 <!-- docs:section content -->
 ## Działanie i obsługa
 
-Istniejący harmonogram `17 */6 * * *` wykonuje synchronizację Semcod oraz sześciu jawnie zarządzanych projektów Autogrammar. Ich opisy i tematy aktualizuje tryb `--metadata-only --skip-profile`; adresy WWW, GitHub Pages i profil organizacji pozostają poza tym trybem. Dla Semcod zachowano dotychczasową synchronizację wraz z profilem i kontrolą widoczności repozytorium przed konfiguracją Pages.
+Istniejący harmonogram `17 */6 * * *` wykonuje synchronizację Semcod oraz 26 jawnie zarządzanych projektów Autogrammar. Ich opisy i tematy aktualizuje tryb `--metadata-only --skip-profile`; adresy WWW, GitHub Pages i profil organizacji pozostają poza tym trybem. Dla Semcod zachowano dotychczasową synchronizację wraz z profilem i kontrolą widoczności repozytorium przed konfiguracją Pages.
 
 Repozytoria zarządzane centralnie nie potrzebują lokalnego triggera ani ORG_SYNC_PAT. Sekret istniejącego koordynatora musi mieć rzeczywiste uprawnienia do modyfikacji wskazanych celów. Nie kopiujemy osobistego tokena operatora do repozytoriów członkowskich.
 
@@ -80,3 +80,4 @@ Dodanie projektu wymaga jawnej pozycji w katalogu, konfiguracji organizacji, tes
 - Wersja 2 (2026-09-06): cztery cele Autogrammar; dowody wykonania dla imgl pozostają powyżej.
 - Wersja 3 (2026-10-23): dodano autogrammar/nlp2cmd i test pełnej tożsamości oraz ograniczeń wykonania. [Zgłoszenie #5](https://github.com/semcod/.github/issues/5) śledzi wdrożenie. Weryfikacja zapisu dla nlp2cmd jest osobnym krokiem po scaleniu; wcześniejszy sukces imgl nie jest dowodem uprawnień dla nowego celu.
 - Wersja 4 (2026-12-17): dodano autogrammar/curllm. Jego lokalny trigger kończył się błędem „Parameter token or opts.auth is required” ([przebieg 49918649920](https://github.com/autogrammar/curllm/actions/runs/49918649920)), bo repozytorium nie ma ORG_SYNC_PAT. Test zakresu obejmuje teraz nlp2cmd i curllm. [Zgłoszenie #7](https://github.com/semcod/.github/issues/7) śledzi wdrożenie. Podgląd, zapis i odczyt dla curllm są osobnym krokiem po scaleniu, a trigger konsumenta zostanie wycofany w osobnym tickecie curllm.
+- Wersja 5 (2026-12-17): dodano 20 publicznych repozytoriów Autogrammar (codot, cql, dbos, doql, env2llm, gillm, hillm, intract, iterun, nexu, nlp2dsl, nlp2env, nlp2uri, oql, redsl, sumd, testql, tillm, vql, weboql). Ostatnie uruchomienie lokalnego triggera kończyło się w każdym z nich błędem braku tokena. Test zakresu sprawdza teraz każdy zarządzany cel Autogrammar. [Zgłoszenie #9](https://github.com/semcod/.github/issues/9) śledzi wdrożenie. Prywatne autogrammar/text2dsl ma ten sam wadliwy trigger, ale pozostaje poza listą do czasu potwierdzenia dostępu koordynatora do prywatnych celów.

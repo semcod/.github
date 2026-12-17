@@ -1,0 +1,23 @@
+{
+  "ticket": "ticket-009",
+  "summary": "Enroll 20 more Autogrammar repositories in central metadata synchronization",
+  "allowedPaths": [
+    "org-sync/managed-repositories.json",
+    "org-sync/tests/test_routing.py",
+    "docs/information/org-metadata-sync.md",
+    "project/ticket-009/**"
+  ],
+  "forbiddenPaths": [
+    ".github/workflows/**",
+    ".env",
+    "org-sync/config/**"
+  ],
+  "authorization": "SESSION_EXECUTION_AUTHORIZATION",
+  "issue": "https://github.com/semcod/.github/issues/9",
+  "planfile": "PLF-001",
+  "status": "IN_PROGRESS",
+  "phase": "PUBLICATION",
+  "maxActiveMinutes": 180,
+  "acceptedBaseSha": "e8294393c258a85d77c9644255c679808caf33a9",
+  "outcome": "Publish the enrollment through the independent Validator; verify per-target dry-run, apply and readback before consumer trigger retirement."
+}

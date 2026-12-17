@@ -3,6 +3,7 @@
   "coordinator": "semcod/.github",
   "scheduled_repositories": [
     "autogrammar/code2schema",
+    "autogrammar/curllm",
     "autogrammar/imgl",
     "autogrammar/nlp2cmd",
     "autogrammar/op3",

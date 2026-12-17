@@ -18,10 +18,15 @@ class RoutingTests(unittest.TestCase):
     def test_preserves_foreign_owner_with_same_name(self):
         self.assertEqual(self.select('repository_dispatch', {'action': 'org-repo-changed', 'client_payload': {'repository': 'autogrammar/imgl'}}), (['autogrammar/imgl'], False))
 
-    def test_nlp2cmd_enrollment_preserves_full_identity(self):
-        target = 'autogrammar/nlp2cmd'
+    def test_enrollment_preserves_full_identity(self):
+        for target in ('autogrammar/nlp2cmd', 'autogrammar/curllm'):
+            with self.subTest(target=target):
+                self.assert_metadata_only_target(target)
+
+    def assert_metadata_only_target(self, target):
+        org, name = target.split('/')
         self.assertIn(target, self.select('schedule', {})[0])
-        self.assertNotIn('semcod/nlp2cmd', self.select('schedule', {})[0])
+        self.assertNotIn(f'semcod/{name}', self.select('schedule', {})[0])
         self.assertEqual(self.select('repository_dispatch', {
             'action': 'org-repo-changed', 'client_payload': {'repository': target}
         }), ([target], False))
@@ -34,8 +39,8 @@ class RoutingTests(unittest.TestCase):
                     self.assertEqual(run_event.run_targets([target], dry_run, 'semcod/.github'), 0)
                 self.assertEqual(call.call_count, 1)
                 args = call.call_args.args[0]
-                self.assertEqual(args[args.index('--org') + 1], 'autogrammar')
-                self.assertEqual(args[args.index('--repository') + 1], 'nlp2cmd')
+                self.assertEqual(args[args.index('--org') + 1], org)
+                self.assertEqual(args[args.index('--repository') + 1], name)
                 self.assertIn('--metadata-only', args)
                 self.assertIn('--skip-profile', args)
                 self.assertEqual('--dry-run' in args, dry_run)

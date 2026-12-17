@@ -1,0 +1,22 @@
+{
+  "ticket": "ticket-007",
+  "summary": "Enroll autogrammar/curllm in central metadata synchronization",
+  "allowedPaths": [
+    "org-sync/managed-repositories.json",
+    "org-sync/tests/test_routing.py",
+    "docs/information/org-metadata-sync.md",
+    "project/ticket-007/**"
+  ],
+  "forbiddenPaths": [
+    ".github/workflows/**",
+    ".env",
+    "org-sync/config/**"
+  ],
+  "authorization": "SESSION_EXECUTION_AUTHORIZATION",
+  "issue": "https://github.com/semcod/.github/issues/7",
+  "status": "IN_PROGRESS",
+  "phase": "PUBLICATION",
+  "maxActiveMinutes": 120,
+  "acceptedBaseSha": "c12602ad14d9001c583d43fd015f63854078ca13",
+  "outcome": "Publish enrollment through independent Validator; verify target-only dry-run, apply and metadata readback before consumer trigger retirement."
+}

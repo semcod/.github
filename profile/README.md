@@ -1,7 +1,7 @@
 # Semcod
 
 [![Organization](https://img.shields.io/badge/GitHub-semcod-black.svg)](https://github.com/semcod)
-[![Projects](https://img.shields.io/badge/projects-103-blue.svg)](https://github.com/semcod?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-105-blue.svg)](https://github.com/semcod?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, automatyzacja LLM, orchestracja i delivery.
@@ -136,6 +136,8 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [usbc](https://github.com/semcod/usbc) · [www](https://semcod.github.io/usbc/) | See and use USB / USB-C peripherals: devices, Type-C ports, Power Delivery, alternate modes, USB4, and the Python library for each | Python |
 | [vallm](https://github.com/semcod/vallm) · [www](https://semcod.github.io/vallm/) | A complete toolkit for validating LLM-generated code | HTML |
 | [weekly](https://github.com/semcod/weekly) · [www](https://semcod.github.io/weekly/) | Weekly | Python |
+| [welllint](https://github.com/semcod/welllint) · [www](https://semcod.github.io/welllint/) | Check Wellmanifest standards, adoption and evidence using Policy DSL | Python |
+| [wellpulse](https://github.com/semcod/wellpulse) · [www](https://semcod.github.io/wellpulse/) | Review URI Bus anomalies with Planfile, Wellmanifest Live and optional OQLLM opinions | Python |
 | [willset](https://github.com/semcod/willset) · [www](https://semcod.github.io/willset/) | Typed SQLite settings with authenticated CLI, SQL and URI transports | Python |
 | [wup](https://github.com/semcod/wup) · [www](https://semcod.github.io/wup/) | WUP (What's Up) - Intelligent file watcher for regression testing in large projects | Python |
 | [wupbro](https://github.com/semcod/wupbro) · [www](https://semcod.github.io/wupbro/) | WUP Browser Dashboard — FastAPI backend for WUP regression watcher | HTML |
@@ -151,7 +153,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 
 ## Statystyki
 
-- **Łącznie projektów**: 102
+- **Łącznie projektów**: 104
 - **Strony projektów**: `https://semcod.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-17_

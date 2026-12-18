@@ -1,7 +1,7 @@
 # Semcod
 
 [![Organization](https://img.shields.io/badge/GitHub-semcod-black.svg)](https://github.com/semcod)
-[![Projects](https://img.shields.io/badge/projects-105-blue.svg)](https://github.com/semcod?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-106-blue.svg)](https://github.com/semcod?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, automatyzacja LLM, orchestracja i delivery.
@@ -74,6 +74,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [fixos-native](https://github.com/semcod/fixos-native) · [www](https://semcod.github.io/fixos-native/) | Fixos Native | Python |
 | [fixpi](https://github.com/semcod/fixpi) · [www](https://semcod.github.io/fixpi/) | Local Raspberry Pi network recovery powered by fixos | Python |
 | [fixplesk](https://github.com/semcod/fixplesk) · [www](https://semcod.github.io/fixplesk/) | Tenant-scoped Plesk and WordPress diagnostics, declarative playbooks, and guarded remediation | Python |
+| [fixswap](https://github.com/semcod/fixswap) · [www](https://semcod.github.io/fixswap/) | Linux adaptive swap preference controller | Python |
 | [flas](https://github.com/semcod/flas) · [www](https://semcod.github.io/flas/) | One flasher for IoT boards: ESP32/ESP8266, RP2040/RP2350, STM32, AVR, SAMD, nRF52, Teensy, SWD probes, UF2, MicroPython WebREPL and… | Python |
 | [flowguard](https://github.com/semcod/flowguard) · [www](https://semcod.github.io/flowguard/) | Autonomous bounded concurrent dispatch and flow governor for Heyasa | Python |
 | [gitev](https://github.com/semcod/gitev) · [www](https://semcod.github.io/gitev/) | Gitev | Python |
@@ -153,7 +154,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 
 ## Statystyki
 
-- **Łącznie projektów**: 104
+- **Łącznie projektów**: 105
 - **Strony projektów**: `https://semcod.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-18_

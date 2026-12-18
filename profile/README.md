@@ -103,7 +103,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [planfile-journal](https://github.com/semcod/planfile-journal) · [www](https://semcod.github.io/planfile-journal/) | Ultra-fast reverse-seek JSONL tail, cryptographic hash chain, and PLOG/1 projection for planfile | Rust |
 | [planfile-semantic](https://github.com/semcod/planfile-semantic) · [www](https://semcod.github.io/planfile-semantic/) | Ultra-fast text similarity and duplicate detection for planfile | Python |
 | [portalhub](https://github.com/semcod/portalhub) · [www](https://semcod.github.io/portalhub/) | Local portal, host and willmux VM observation/control hub | Python |
-| [portalmenu](https://github.com/semcod/portalmenu) · [www](https://semcod.github.io/portalmenu/) | Embeddable menu for PortalHub: HTML, JS, Node, Python and PHP | JavaScript |
+| [portalmenu](https://github.com/semcod/portalmenu) · [www](https://semcod.github.io/portalmenu/) | Embeddable menu for PortalHub: HTML, JS, Node, Python and PHP | Python |
 | [prefact](https://github.com/semcod/prefact) · [www](https://semcod.github.io/prefact/) | Python code quality tool with LLM-aware rules, plugin system, and enterprise features | Python |
 | [projan](https://github.com/semcod/projan) · [www](https://semcod.github.io/projan/) | Generate evidence-backed project analysis and documentation | Python |
 | [protos](https://github.com/semcod/protos) · [www](https://semcod.github.io/protos/) | Migration tool and delegation platform for extracting bounded slices from legacy systems | Python |

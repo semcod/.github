@@ -83,7 +83,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [giton](https://github.com/semcod/giton) · [www](https://semcod.github.io/giton/) | Local AI layer for git: orchestrates policies & plugins between commit and push. | HTML |
 | [glon](https://github.com/semcod/glon) · [www](https://semcod.github.io/glon/) | Python package for garbage collection utilities and memory management | Python |
 | [godot](https://github.com/semcod/godot) · [www](https://semcod.github.io/godot/) | Godot | HTML |
-| [grapholog](https://github.com/semcod/grapholog) · [www](https://semcod.github.io/grapholog/) | One-shot terminal project graphs, syntax fingerprints and project comparison | HTML |
+| [grapholog](https://github.com/semcod/grapholog) · [www](https://semcod.github.io/grapholog/) | One-shot terminal project graphs, syntax fingerprints and project comparison | Python |
 | [heal](https://github.com/semcod/heal) · [www](https://semcod.github.io/heal/) | A Python package for healing and wellness | Python |
 | [intent](https://github.com/semcod/intent) · [www](https://semcod.github.io/intent/) | IntentForge - Intent-Driven Development Framework that turns natural language into executable code, featuring secure sandboxed… | Python |
 | [korullm](https://github.com/semcod/korullm) · [www](https://semcod.github.io/korullm/) | Policy-aware LLM routing, transports and drive strategies extracted from Koru. | Python |

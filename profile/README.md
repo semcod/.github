@@ -1,7 +1,7 @@
 # Semcod
 
 [![Organization](https://img.shields.io/badge/GitHub-semcod-black.svg)](https://github.com/semcod)
-[![Projects](https://img.shields.io/badge/projects-107-blue.svg)](https://github.com/semcod?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-108-blue.svg)](https://github.com/semcod?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, automatyzacja LLM, orchestracja i delivery.
@@ -96,6 +96,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [nfo](https://github.com/semcod/nfo) · [www](https://semcod.github.io/nfo/) | Automatic function logging system with decorators, supporting multiple output sinks (SQLite, CSV, Markdown, Prometheus) and LLM-powered… | Python |
 | [nxdo](https://github.com/semcod/nxdo) · [www](https://semcod.github.io/nxdo/) | Generate the next 10 project tasks from project state, git history and an LLM prompt. | Python |
 | [pactfix](https://github.com/semcod/pactfix) · [www](https://semcod.github.io/pactfix/) | Real-time Bash script analyzer and auto-fixer with ShellCheck integration. | Python |
+| [pay-semcod-com](https://github.com/semcod/pay-semcod-com) · [www](https://semcod.github.io/pay-semcod-com/) | Pay Semcod Com | PHP |
 | [pentests](https://github.com/semcod/pentests) · [www](https://semcod.github.io/pentests/) | Reference implementation of wellmanifest/pentest: defensive HTTPS/Docker security verification, hash-chained audit logs, private report… | Python |
 | [pfix](https://github.com/semcod/pfix) · [www](https://semcod.github.io/pfix/) | Self-healing Python — catches runtime errors, fixes code & dependencies via LLM + MCP | Python |
 | [planfile-analyzer](https://github.com/semcod/planfile-analyzer) · [www](https://semcod.github.io/planfile-analyzer/) | Ultra-fast code analyzer, task/metric extractor and repo scanner for planfile | Rust |
@@ -155,7 +156,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 
 ## Statystyki
 
-- **Łącznie projektów**: 106
+- **Łącznie projektów**: 107
 - **Strony projektów**: `https://semcod.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-21_

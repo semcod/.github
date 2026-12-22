@@ -1,7 +1,7 @@
 # Semcod
 
 [![Organization](https://img.shields.io/badge/GitHub-semcod-black.svg)](https://github.com/semcod)
-[![Projects](https://img.shields.io/badge/projects-108-blue.svg)](https://github.com/semcod?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-109-blue.svg)](https://github.com/semcod?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, automatyzacja LLM, orchestracja i delivery.
@@ -51,6 +51,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [apifit](https://github.com/semcod/apifit) · [www](https://semcod.github.io/apifit/) | Match API operations and adapt JSON messages across OpenAPI, MCP and WellManifest | Python |
 | [archpat](https://github.com/semcod/archpat) · [www](https://semcod.github.io/archpat/) | Pattern-aware architecture graph synthesis from user stories | Python |
 | [ats-benchmark](https://github.com/semcod/ats-benchmark) · [www](https://semcod.github.io/ats-benchmark/) | Ats Benchmark | Python |
+| [benefit](https://github.com/semcod/benefit) · [www](https://semcod.github.io/benefit/) | Rank projects and tasks by the measured benefit they bring to the other libraries that depend on them | Python |
 | [bottlenecks](https://github.com/semcod/bottlenecks) · [www](https://semcod.github.io/bottlenecks/) | Find bottlenecks everywhere: Python code (static), runtime (cProfile), pipelines/DAGs and host system resources | Python |
 | [clickmd](https://github.com/semcod/clickmd) · [www](https://semcod.github.io/clickmd/) | Markdown rendering for CLI applications with syntax highlighting | HTML |
 | [code2docs](https://github.com/semcod/code2docs) · [www](https://semcod.github.io/code2docs/) | Auto-generate and sync project documentation from source code analysis | Python |
@@ -156,7 +157,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 
 ## Statystyki
 
-- **Łącznie projektów**: 107
+- **Łącznie projektów**: 108
 - **Strony projektów**: `https://semcod.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-22_

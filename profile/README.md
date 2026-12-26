@@ -59,7 +59,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [code2graph](https://github.com/semcod/code2graph) · [www](https://semcod.github.io/code2graph/) | Semantic code graph and topology models for static analysis | Python |
 | [code2llm-rust](https://github.com/semcod/code2llm-rust) · [www](https://semcod.github.io/code2llm-rust/) | High-performance native Rust acceleration extension for code2llm | Rust |
 | [code2toon](https://github.com/semcod/code2toon) · [www](https://semcod.github.io/code2toon/) | TOON (Topology Oriented Object Notation) parser, validator, and schema engine | Python |
-| [complementarity](https://github.com/semcod/complementarity) · [www](https://semcod.github.io/complementarity/) | Implementation of the complementarity comparison between projects. | — |
+| [complementarity](https://github.com/semcod/complementarity) · [www](https://semcod.github.io/complementarity/) | Implementation of the complementarity comparison between projects. | Python |
 | [content](https://github.com/semcod/content) · [www](https://semcod.github.io/content/) | Content service: allowlisted lockerless commands published over HTTP and JSON | Python |
 | [costs](https://github.com/semcod/costs) · [www](https://semcod.github.io/costs/) | Zero-config AI cost calculator per commit/model with liteLLM | Python |
 | [coterminal](https://github.com/semcod/coterminal) · [www](https://semcod.github.io/coterminal/) | Event-sourced terminal agent watcher and auto-responder (CQRS + ES) | Python |

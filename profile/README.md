@@ -1,7 +1,7 @@
 # Semcod
 
 [![Organization](https://img.shields.io/badge/GitHub-semcod-black.svg)](https://github.com/semcod)
-[![Projects](https://img.shields.io/badge/projects-110-blue.svg)](https://github.com/semcod?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-111-blue.svg)](https://github.com/semcod?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, automatyzacja LLM, orchestracja i delivery.
@@ -46,6 +46,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 
 | Projekt | Opis | Język |
 |---------|------|-------|
+| [agent-telemetry](https://github.com/semcod/agent-telemetry) · [www](https://semcod.github.io/agent-telemetry/) | Read-only usage and session state of coding agents. | — |
 | [algitex](https://github.com/semcod/algitex) · [www](https://semcod.github.io/algitex/) | Progressive algorithmization toolchain — from LLM to deterministic code, from proxy to tickets | Python |
 | [algocode](https://github.com/semcod/algocode) · [www](https://semcod.github.io/algocode/) | Algorithmic Code & Backlog Analysis Engine with NL-DSL-LLM Architecture and MCP Server | Python |
 | [apifit](https://github.com/semcod/apifit) · [www](https://semcod.github.io/apifit/) | Match API operations and adapt JSON messages across OpenAPI, MCP and WellManifest | Python |
@@ -158,7 +159,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 
 ## Statystyki
 
-- **Łącznie projektów**: 109
+- **Łącznie projektów**: 110
 - **Strony projektów**: `https://semcod.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-27_

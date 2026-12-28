@@ -79,7 +79,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [fixpi](https://github.com/semcod/fixpi) · [www](https://semcod.github.io/fixpi/) | Local Raspberry Pi network recovery powered by fixos | Python |
 | [fixplesk](https://github.com/semcod/fixplesk) · [www](https://semcod.github.io/fixplesk/) | Tenant-scoped Plesk and WordPress diagnostics, declarative playbooks, and guarded remediation | Python |
 | [fixswap](https://github.com/semcod/fixswap) · [www](https://semcod.github.io/fixswap/) | Linux adaptive swap preference controller | Python |
-| [fixusb](https://github.com/semcod/fixusb) · [www](https://semcod.github.io/fixusb/) | Linux USB fault detection and targeted autosuspend mitigation for HostGuard and UriBus | — |
+| [fixusb](https://github.com/semcod/fixusb) · [www](https://semcod.github.io/fixusb/) | Linux USB fault detection and targeted autosuspend mitigation for HostGuard and UriBus | Python |
 | [flas](https://github.com/semcod/flas) · [www](https://semcod.github.io/flas/) | One flasher for IoT boards: ESP32/ESP8266, RP2040/RP2350, STM32, AVR, SAMD, nRF52, Teensy, SWD probes, UF2, MicroPython WebREPL and… | Python |
 | [flowguard](https://github.com/semcod/flowguard) · [www](https://semcod.github.io/flowguard/) | Autonomous bounded concurrent dispatch and flow governor for Heyasa | Python |
 | [gitev](https://github.com/semcod/gitev) · [www](https://semcod.github.io/gitev/) | Gitev | Python |

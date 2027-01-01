@@ -71,7 +71,7 @@ Ekosystem open-source do semantycznej optymalizacji kodu — analiza, jakość, 
 | [domd](https://github.com/semcod/domd) · [www](https://semcod.github.io/domd/) | ✓ DoMD - Do Markdown Docs - automatically detect, run and show working commands in DONE.md and errors in TODO.md markdown files | Python |
 | [estimation](https://github.com/semcod/estimation) · [www](https://semcod.github.io/estimation/) | Historical CPU, memory, I/O, energy and duration estimates for ticket-bound URI processes | Python |
 | [find](https://github.com/semcod/find) · [www](https://semcod.github.io/find/) | Local evidence-backed project search with SQLite FTS5, DSL and Polish/English NL | Python |
-| [fixaccess](https://github.com/semcod/fixaccess) · [www](https://semcod.github.io/fixaccess/) | Project in the organization ecosystem. | Python |
+| [fixaccess](https://github.com/semcod/fixaccess) · [www](https://semcod.github.io/fixaccess/) | Bounded access repair for Linux desktop and temporary directories, with a FixOS diagnostic plugin | Python |
 | [fixell](https://github.com/semcod/fixell) · [www](https://semcod.github.io/fixell/) | Fixell - Zdalna naprawa systemu Linux z AI (Ollama) w trybie awaryjnym, wspierająca Fedorę, Ubuntu i Debiana poprzez interaktywną… | Python |
 | [fixgpu](https://github.com/semcod/fixgpu) · [www](https://semcod.github.io/fixgpu/) | Read-only local GPU observation for Linux: NVIDIA and DRM metrics with explicit unknowns | Python |
 | [fixmem](https://github.com/semcod/fixmem) · [www](https://semcod.github.io/fixmem/) | RAM and storage lifecycle inspection plus project .cache declarations | Python |
